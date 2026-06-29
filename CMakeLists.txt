@@ -3,7 +3,7 @@
 cmake_minimum_required(VERSION 3.27)
 project(event_sourcing_project
         VERSION 1.0.0
-        DESCRIPTION "Servico baseado em event sourcing com eventos imutaveis e projecoes."
+        DESCRIPTION "Service baseado in event sourcing with eventos immutable and projecoes."
         HOMEPAGE_URL "https://git.example.com/event-sourcing-project"
         LANGUAGES C)
 
